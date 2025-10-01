@@ -1,0 +1,58 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer protective circle -->
+  <circle cx="50" cy="50" r="48" stroke="url(#logoGradient)" stroke-width="1.5" opacity="0.3"/>
+  
+  <!-- 8 Lotus Petals representing 8 Limbs of Yoga (Ashtanga) -->
+  <!-- Top petal -->
+  <path d="M50 10 Q45 20 50 28 Q55 20 50 10" fill="url(#logoGradient)" opacity="0.8"/>
+  <!-- Top-right petal -->
+  <path d="M68 18 Q60 25 58 33 Q66 31 68 18" fill="url(#logoGradient)" opacity="0.8"/>
+  <!-- Right petal -->
+  <path d="M85 40 Q75 42 70 50 Q75 58 85 60" fill="url(#logoGradient)" opacity="0.8"/>
+  <!-- Bottom-right petal -->
+  <path d="M75 75 Q68 68 60 68 Q62 76 75 75" fill="url(#logoGradient)" opacity="0.8"/>
+  <!-- Bottom petal -->
+  <path d="M50 90 Q45 80 50 72 Q55 80 50 90" fill="url(#logoGradient)" opacity="0.8"/>
+  <!-- Bottom-left petal -->
+  <path d="M25 75 Q32 68 40 68 Q38 76 25 75" fill="url(#logoGradient)" opacity="0.8"/>
+  <!-- Left petal -->
+  <path d="M15 60 Q25 58 30 50 Q25 42 15 40" fill="url(#logoGradient)" opacity="0.8"/>
+  <!-- Top-left petal -->
+  <path d="M32 18 Q40 25 42 33 Q34 31 32 18" fill="url(#logoGradient)" opacity="0.8"/>
+  
+  <!-- Inner circle -->
+  <circle cx="50" cy="50" r="22" fill="url(#logoGradient)" opacity="0.25"/>
+  <circle cx="50" cy="50" r="22" stroke="#a0785a" stroke-width="2.5" fill="none"/>
+  
+  <!-- Om Symbol (ॐ) in center -->
+  <g transform="translate(50, 50)">
+    <!-- Simplified Om representation -->
+    <path d="M-8 -5 Q-10 -8 -6 -10 Q-2 -12 2 -10 Q6 -8 8 -5" 
+          stroke="#a0785a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="6" cy="-8" r="2.5" fill="#a0785a"/>
+    <path d="M-8 -5 Q-8 0 -4 3 Q0 6 4 3 Q8 0 8 -5" 
+          stroke="#a0785a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M0 3 L0 8" stroke="#a0785a" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="0" cy="10" r="2" fill="#a0785a"/>
+    <path d="M-10 8 Q-8 10 -6 8" stroke="#a0785a" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Small dots between petals (representing unity) -->
+  <circle cx="50" cy="5" r="2" fill="#d4a574"/>
+  <circle cx="73" cy="13" r="2" fill="#d4a574"/>
+  <circle cx="90" cy="35" r="2" fill="#d4a574"/>
+  <circle cx="90" cy="65" r="2" fill="#d4a574"/>
+  <circle cx="73" cy="87" r="2" fill="#d4a574"/>
+  <circle cx="50" cy="95" r="2" fill="#d4a574"/>
+  <circle cx="27" cy="87" r="2" fill="#d4a574"/>
+  <circle cx="10" cy="65" r="2" fill="#d4a574"/>
+  <circle cx="10" cy="35" r="2" fill="#d4a574"/>
+  <circle cx="27" cy="13" r="2" fill="#d4a574"/>
+  
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a0785a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4a574;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>

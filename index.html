@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MMM – Moh Mindfulness Movement</title>
+    <meta name="description" content="Your personal guide to yoga asanas and pranayama. Learn mindfully, move intentionally." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+      <div class="container nav-container">
+        <div class="brand-nav">
+          <div class="logo">
+            <img src="images/mmm%20logo.png?v=3" alt="MMM Logo" width="105" height="105">
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">MMM</span>
+            <span class="brand-tagline">Moh • Mindful • Movement</span>
+          </div>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        
+        <ul class="nav-tabs">
+          <li><a href="#home" class="nav-link active" data-tab="home">Home</a></li>
+          <li><a href="#asanas" class="nav-link" data-tab="asanas">Find Your Asana</a></li>
+          <li><a href="#pranayama" class="nav-link" data-tab="pranayama">Pranayama</a></li>
+          <li><a href="#about" class="nav-link" data-tab="about">About</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Home / Landing Page -->
+    <section id="home-section" class="tab-content active">
+      <!-- Hero Section -->
+      <div class="hero">
+        <div class="hero-content">
+          <h1 class="hero-title">Welcome to Your Yoga Journey</h1>
+          <p class="hero-subtitle">Moh Mindfulness Movement</p>
+          <p class="hero-description">
+            Discover personalized yoga practices designed for your unique needs. 
+            Whether you're seeking flexibility, strength, balance, or peace of mind, 
+            we're here to guide you every step of the way.
+          </p>
+          <div class="hero-actions">
+            <button class="btn primary large" onclick="switchTab('asanas')">Find Your Practice</button>
+            <button class="btn secondary large" onclick="switchTab('pranayama')">Start with Breath</button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <!-- Placeholder for yoga illustration -->
+          <div class="yoga-illustration">
+            <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="200" cy="200" r="180" fill="url(#heroGrad)" opacity="0.1"/>
+              <circle cx="200" cy="120" r="30" fill="url(#heroGrad)"/>
+              <path d="M200 150 L200 280 M200 200 L150 250 M200 200 L250 250 M200 280 L160 350 M200 280 L240 350" 
+                    stroke="url(#heroGrad)" stroke-width="8" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#a0785a;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#d4a574;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Yoga Philosophy Section -->
+      <div class="yoga-philosophy">
+        <div class="container philosophy-content">
+          <h2 class="scroll-fade-in">The Ancient Wisdom of Yoga</h2>
+          <p class="philosophy-intro">
+            Yoga is more than physical postures—it is a profound journey of self-discovery, inner peace, and holistic well-being. 
+            Rooted in the timeless wisdom of Patanjali's Yoga Sutras, yoga offers a path to unite body, mind, and spirit. 
+            Through mindful practice, we cultivate balance, strength, and serenity, transforming not just our bodies, but our entire way of being.
+          </p>
+
+          <div class="shloka-card scroll-fade-in">
+            <p class="shloka-sanskrit">योगश्चित्तवृत्तिनिरोधः</p>
+            <p class="shloka-transliteration">Yogaś-citta-vṛtti-nirodhaḥ</p>
+            <p class="shloka-translation">
+              <strong>Yoga Sutra 1.2:</strong> "Yoga is the cessation of the fluctuations of the mind." 
+              Through yoga, we learn to quiet the restless chatter of our thoughts and discover the profound peace that lies within.
+            </p>
+          </div>
+
+          <div class="shloka-card scroll-fade-in">
+            <p class="shloka-sanskrit">तदा द्रष्टुः स्वरूपेऽवस्थानम्</p>
+            <p class="shloka-transliteration">Tadā draṣṭuḥ svarūpe-'vasthānam</p>
+            <p class="shloka-translation">
+              <strong>Yoga Sutra 1.3:</strong> "Then the seer abides in their true nature." 
+              When the mind becomes still, we reconnect with our authentic self—pure, radiant, and whole.
+            </p>
+          </div>
+
+          <div class="shloka-card scroll-fade-in">
+            <p class="shloka-sanskrit">स्थिरसुखमासनम्</p>
+            <p class="shloka-transliteration">Sthira-sukham-āsanam</p>
+            <p class="shloka-translation">
+              <strong>Yoga Sutra 2.46:</strong> "Asana should be steady and comfortable." 
+              True yoga practice balances effort with ease, strength with softness, creating harmony in every pose and every breath.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Features Section -->
+      <div class="features-section">
+        <div class="container">
+          <h2 class="section-title scroll-fade-in">What You'll Discover</h2>
+          <div class="features-grid">
+            <div class="feature-card scroll-fade-in">
+              <div class="feature-icon">🧘‍♀️</div>
+              <h3>Personalized Asanas</h3>
+              <p>Get yoga pose recommendations tailored to your goals, experience level, and body needs.</p>
+            </div>
+            <div class="feature-card scroll-fade-in">
+              <div class="feature-icon">🌬️</div>
+              <h3>Daily Pranayama</h3>
+              <p>Master breathing techniques that calm your mind and energize your body in just 5-7 minutes.</p>
+            </div>
+            <div class="feature-card scroll-fade-in">
+              <div class="feature-icon">📚</div>
+              <h3>Step-by-Step Guidance</h3>
+              <p>Learn each pose with detailed instructions, benefits, and safety considerations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instructor Section -->
+      <div class="instructor-section">
+        <div class="instructor-container">
+          <div class="instructor-header">
+            <h2 class="scroll-fade-in">Meet Your Guide</h2>
+            <p>Dedicated to helping you discover the transformative power of yoga</p>
+          </div>
+          
+          <div class="instructor-content">
+            <div class="instructor-image">
+              <img src="images/Aragon-Headshot-75.jpeg" alt="Mohini Yadav - Yoga Instructor">
+            </div>
+            <div class="instructor-bio">
+              <h3 class="instructor-name">Mohini Yadav</h3>
+              <p class="instructor-title">Certified Yoga Instructor & Wellness Guide</p>
+              
+              <p>
+                Namaste! I'm Mohini, and I believe that yoga is for everyone—regardless of age, flexibility, or experience level. 
+                My journey with yoga began as a personal quest for balance and peace, and it has blossomed into a passion for 
+                sharing this ancient practice with others.
+              </p>
+              
+              <p>
+                Through MMM (Moh Mindfulness Movement), I aim to make yoga accessible, personalized, and deeply meaningful. 
+                Whether you're seeking physical strength, mental clarity, or spiritual growth, I'm here to guide you with 
+                compassion, authenticity, and expertise.
+              </p>
+              
+              <p>
+                My teaching philosophy is rooted in the wisdom of Patanjali's Yoga Sutras, emphasizing mindfulness, breath awareness, 
+                and the beautiful union of body, mind, and spirit. Every practice is an opportunity to reconnect with yourself 
+                and discover your inner strength.
+              </p>
+              
+              <div class="instructor-credentials">
+                <h4>Qualifications & Expertise</h4>
+                <ul>
+                  <li>Certified Yoga Teacher (RYT 200)</li>
+                  <li>Specialization in Hatha & Vinyasa Yoga</li>
+                  <li>Pranayama & Meditation Practitioner</li>
+                  <li>Holistic Wellness Coach</li>
+                  <li>Dedicated to continuous learning and practice</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Section -->
+      <div class="cta-section">
+        <div class="container">
+          <h2>Ready to Begin?</h2>
+          <p>Start your mindful movement practice today</p>
+          <button class="btn primary large" onclick="switchTab('asanas')">Get Started</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Find Your Asana Tab -->
+    <section id="asanas-section" class="tab-content">
+      <main class="container">
+      <!-- Asana Finder Section -->
+      <section class="card" aria-labelledby="form-title">
+        <div class="section-header">
+          <h2 id="form-title">🧘 Find Your Asanas</h2>
+          <p class="section-desc">Tell us about your practice and we'll suggest poses</p>
+        </div>
+        <form id="needs-form" class="grid" novalidate>
+          <div class="field">
+            <label for="goal">Primary goal</label>
+            <select id="goal" name="goal" required>
+              <option value="" disabled selected>Select a goal</option>
+              <option value="flexibility">Flexibility</option>
+              <option value="strength">Strength</option>
+              <option value="balance">Balance</option>
+              <option value="relaxation">Relaxation / Stress Relief</option>
+              <option value="back_pain">Back Pain Relief</option>
+              <option value="energy">Energy Boost</option>
+            </select>
+            <small class="hint">What would you like to focus on today?</small>
+          </div>
+
+          <div class="field">
+            <label for="level">Experience level</label>
+            <select id="level" name="level" required>
+              <option value="" disabled selected>Select level</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="duration">Session duration</label>
+            <select id="duration" name="duration">
+              <option value="15">15 minutes</option>
+              <option value="20">20 minutes</option>
+              <option value="30" selected>30 minutes</option>
+              <option value="45">45 minutes</option>
+              <option value="60">60 minutes</option>
+            </select>
+          </div>
+
+          <fieldset class="field">
+            <legend>Areas of focus</legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="areas" value="neck_shoulders">Neck & Shoulders</label>
+              <label class="chip"><input type="checkbox" name="areas" value="back">Back</label>
+              <label class="chip"><input type="checkbox" name="areas" value="hips">Hips</label>
+              <label class="chip"><input type="checkbox" name="areas" value="hamstrings">Hamstrings</label>
+              <label class="chip"><input type="checkbox" name="areas" value="core">Core</label>
+              <label class="chip"><input type="checkbox" name="areas" value="full_body">Full Body</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>Preferred intensity</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="intensity" value="gentle" checked>Gentle</label>
+              <label class="chip"><input type="radio" name="intensity" value="moderate">Moderate</label>
+              <label class="chip"><input type="radio" name="intensity" value="strong">Strong</label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="asana">Asana you want to learn (optional)</label>
+            <input id="asana" name="asana" type="text" placeholder="e.g., Trikonasana (Triangle Pose)" />
+          </div>
+
+          <div class="field">
+            <label for="notes">Notes or considerations (optional)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Injuries, prenatal, discomforts, etc."></textarea>
+          </div>
+
+          <div class="actions">
+            <button type="submit" class="btn primary">Get Suggestions</button>
+            <button type="reset" class="btn">Reset</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card" aria-labelledby="results-title">
+        <div class="section-header">
+          <h2 id="results-title">✨ Suggested Asanas</h2>
+          <p class="section-desc">Click any asana to see step-by-step guidance</p>
+        </div>
+        <div id="results" class="results-grid" aria-live="polite"></div>
+      </section>
+
+      </main>
+    </section>
+
+    <!-- Pranayama Tab -->
+    <section id="pranayama-section" class="tab-content">
+      <main class="container">
+        <div class="page-header">
+          <h1>Pranayama Practice</h1>
+          <p class="page-subtitle">Eight Traditional Breathing Techniques from Yoga Sutras</p>
+        </div>
+
+        <section class="card pranayama-card">
+          <div class="section-header">
+            <h2>Traditional Pranayama Techniques</h2>
+            <p class="section-desc">Master these ancient breath control practices for physical, mental, and spiritual well-being</p>
+          </div>
+          <div id="pranayama-list" class="pranayama-grid"></div>
+        </section>
+
+        <section class="info-card">
+          <h3>Why Pranayama?</h3>
+          <p>Pranayama, the practice of breath control, is a cornerstone of yoga. Regular practice can:</p>
+          <ul>
+            <li>Reduce stress and anxiety</li>
+            <li>Improve focus and mental clarity</li>
+            <li>Increase lung capacity and oxygen flow</li>
+            <li>Balance the nervous system</li>
+            <li>Prepare the mind for meditation</li>
+          </ul>
+        </section>
+      </main>
+    </section>
+
+    <!-- About Tab -->
+    <section id="about-section" class="tab-content">
+      <main class="container">
+        <div class="page-header">
+          <h1>About MMM</h1>
+          <p class="page-subtitle">Moh Mindfulness Movement</p>
+        </div>
+
+        <div class="about-content">
+          <section class="card">
+            <h2>Our Mission</h2>
+            <p>
+              MMM (Moh Mindfulness Movement) is dedicated to making yoga accessible and personalized for everyone. 
+              We believe that yoga is not one-size-fits-all, and every practitioner deserves guidance tailored to 
+              their unique needs, goals, and experience level.
+            </p>
+          </section>
+
+          <section class="card">
+            <h2>What We Offer</h2>
+            <div class="features-list">
+              <div class="feature-item">
+                <h3>🎯 Personalized Recommendations</h3>
+                <p>Get asana suggestions based on your goals, experience level, and areas of focus.</p>
+              </div>
+              <div class="feature-item">
+                <h3>📖 Detailed Instructions</h3>
+                <p>Learn each pose with step-by-step guidance, benefits, and safety considerations.</p>
+              </div>
+              <div class="feature-item">
+                <h3>🌬️ Pranayama Practices</h3>
+                <p>Master essential breathing techniques to complement your asana practice.</p>
+              </div>
+              <div class="feature-item">
+                <h3>🌱 Beginner-Friendly</h3>
+                <p>Whether you're new to yoga or experienced, we meet you where you are.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="card">
+            <h2>Practice Safely</h2>
+            <p>
+              This platform is designed for educational purposes. Always listen to your body and practice within your limits. 
+              If you have any health concerns or injuries, please consult with a qualified yoga instructor or healthcare 
+              professional before beginning any new practice.
+            </p>
+          </section>
+
+          <section class="card cta-card">
+            <h2>Ready to Start Your Journey?</h2>
+            <p>Begin with personalized asana recommendations or daily pranayama practice.</p>
+            <div class="cta-buttons">
+              <button class="btn primary" onclick="switchTab('asanas')">Find Your Asanas</button>
+              <button class="btn secondary" onclick="switchTab('pranayama')">Try Pranayama</button>
+            </div>
+          </section>
+
+          <!-- FAQ Section -->
+          <section class="card faq-section">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>What is Ashtanga Yoga?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Ashtanga Yoga is the traditional eight-limbed path of yoga as described by Patanjali in the Yoga Sutras. It includes Yama (ethical disciplines), Niyama (self-discipline), Asana (postures), Pranayama (breath control), Pratyahara (withdrawal of senses), Dharana (concentration), Dhyana (meditation), and Samadhi (enlightenment).</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Do I need prior experience to start?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>No prior experience is necessary! Our platform is designed for practitioners of all levels. Whether you're a complete beginner or have some experience, you'll find personalized recommendations suited to your current level.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>How often should I practice yoga?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>For beginners, starting with 2-3 sessions per week is ideal. As you build strength and flexibility, you can gradually increase to daily practice. Even 15-20 minutes of daily practice can bring significant benefits. Listen to your body and practice consistently rather than intensely.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>What is the best time to practice yoga?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Early morning (5-7 AM) is considered the most auspicious time in Indian tradition, as the mind is fresh and the environment is peaceful. However, evening practice (6-8 PM) is also beneficial for releasing work stress. Choose a time you can maintain consistently.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Can I practice yoga if I have a desk job and back pain?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Yes! Yoga is excellent for desk workers. Poses like Cat-Cow, Child's Pose, and gentle twists can relieve back pain caused by prolonged sitting. Start with gentle poses and gradually build strength. Many students report significant improvement in 2-3 weeks.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Should I practice on an empty stomach?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Yes, it's best to practice yoga on an empty or light stomach. Wait 2-3 hours after a large meal, or 1 hour after a light snack. This prevents discomfort during twists and inversions. Morning practice before breakfast is ideal.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Can I practice during fasting or festivals?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Light yoga and pranayama are generally safe during fasting. Avoid intense asanas if you're fasting. During festivals, gentle stretching and meditation can help maintain your practice while respecting your body's energy levels.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>What equipment do I need?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>You'll need a yoga mat for comfort and grip. Optional props include yoga blocks, a strap, and a bolster. However, you can start with just a mat and use household items like books or a dupatta as substitutes.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Can I practice if I have joint pain or arthritis?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p><strong>Important:</strong> Please consult your doctor before starting yoga if you have joint pain or arthritis. With medical clearance, yoga can be beneficial as it improves flexibility and reduces inflammation. Start with gentle, supported poses using props like blocks and chairs. Avoid deep bends and high-impact movements. A qualified yoga therapist can create a safe, personalized practice for your condition.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>How long does it take to see results?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Many people notice increased flexibility and reduced stress within 2-3 weeks of regular practice. Strength gains and deeper benefits like improved focus and emotional balance typically develop over 2-3 months. Remember, yoga is a journey, not a destination!</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Can I practice yoga during my menstrual cycle?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Yes, but avoid inversions (headstand, shoulder stand) and intense core work during the first 2-3 days. Gentle forward bends, restorative poses, and pranayama are beneficial. Listen to your body and rest when needed.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>I'm 50+, is it too late to start yoga?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>It's never too late! Many people start yoga in their 50s and 60s with excellent results. Start with beginner-friendly poses, use props for support, and progress at your own pace. Yoga can help maintain mobility, balance, and mental clarity as you age.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Can I practice yoga if I have diabetes or high blood pressure?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p><strong>Important:</strong> Consult your doctor before starting yoga if you have diabetes or blood pressure issues. With medical clearance, yoga can be highly beneficial for managing both conditions. For high BP, avoid intense inversions and breath retention. For diabetes, regular practice helps regulate blood sugar levels. Pranayama and gentle asanas are particularly helpful. Always inform your instructor about your condition and monitor your levels regularly.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>What should I wear for yoga practice?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Wear comfortable, breathable clothing that allows you to move freely. Cotton salwar-kameez, track pants with a fitted top, or yoga wear all work well. Avoid loose clothing that might shift during inversions. Practice barefoot for better grip.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Can I practice yoga if I'm overweight?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Absolutely! Yoga is for every body type. Start with gentle poses, use props for support, and focus on breath and mindfulness. Many students find yoga helps with weight management through increased body awareness and stress reduction.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>How is yoga different from gym exercise?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Yoga combines physical postures with breath control, meditation, and mindfulness. While gym focuses on building muscle and cardio fitness, yoga develops flexibility, balance, mental clarity, and inner peace alongside physical strength. Both can complement each other.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Can I do yoga if I have thyroid issues?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p><strong>Important:</strong> Please consult your doctor and endocrinologist before starting yoga if you have thyroid disorders. With medical clearance, certain yoga practices may support thyroid health. Poses like Shoulder Stand (Sarvangasana) and Fish Pose (Matsyasana) are traditionally believed to stimulate the thyroid gland, but scientific evidence is limited. For hyperthyroidism, avoid intense inversions. Always practice under guidance and continue your prescribed medication. Yoga should complement, not replace, medical treatment.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Is it necessary to be vegetarian to practice yoga?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>No, it's not mandatory. While traditional yoga philosophy encourages sattvic (pure) vegetarian diet, the most important thing is to start your practice. Many practitioners gradually develop dietary preferences naturally through increased body awareness.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Can I practice yoga with my family?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Yes! Yoga is wonderful for families. Simple poses like Tree Pose, Cat-Cow, and breathing exercises can be practiced together. It's a great way to bond while promoting health and wellness for all ages.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>What if I can't sit cross-legged for meditation?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>That's perfectly fine! You can sit on a chair, use cushions for support, or practice meditation lying down. The key is to be comfortable so you can focus on your breath and mind, not on physical discomfort.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </section>
+
+    <!-- Modal for Asana/Pranayama Details -->
+    <div id="asana-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-content">
+        <button class="modal-close" data-close aria-label="Close">&times;</button>
+        <div id="asana-detail"></div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>MMM</h3>
+            <p>Moh Mindfulness Movement</p>
+            <p class="footer-tagline">Traditional Ashtanga Yoga Practice</p>
+          </div>
+          
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p><a href="mailto:monayd13@gmail.com">📧 monayd13@gmail.com</a></p>
+            <p><a href="tel:+919452939332">📞 +91-9452939332</a></p>
+          </div>
+          
+          <div class="footer-section">
+            <h4>Connect</h4>
+            <div class="social-links">
+              <a href="https://www.instagram.com/the_go_getter_girl" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+                Instagram
+              </a>
+              <a href="https://www.linkedin.com/in/mohini-yadav13/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <p class="disclaimer">For educational purposes only. Consult a qualified instructor for personalized guidance.</p>
+          <p class="copyright">© 2025 MMM - Moh Mindfulness Movement. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
